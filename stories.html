@@ -1,0 +1,91 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Stories · Vidushi Binani</title>
+<meta name="description" content="Vidushi Binani — Economics + Psychology at WashU, focused on growth strategy and healthcare.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter+Tight:wght@500;600;650;700&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+<script>new MutationObserver(()=>{for(const c of document.querySelectorAll('.stack td:not([data-l])')){let i=0,p=c;while(p=p.previousElementSibling)i+=p.colSpan;c.dataset.l=c.closest('table').rows[0].cells[i]?.textContent||''}}).observe(document,{childList:true,subtree:true})</script>
+</head>
+<body>
+<header class="top">
+  <div class="wrap">
+    <a class="mark" href="index.html"><svg viewBox="0 0 28 32" aria-hidden="true"><path d="M2.5 31V14.5a11.5 11.5 0 0 1 23 0V31" fill="none" stroke="var(--gold)" stroke-width="2.2"/><text x="14" y="25" text-anchor="middle" font-family="Inter Tight,Inter,sans-serif" font-weight="700" font-size="9.5" fill="currentColor">VB</text></svg><span>Vidushi Binani</span></a>
+    <button class="menu" id="menuBtn" aria-expanded="false" aria-controls="siteNav">Menu</button>
+    <nav class="nav" id="siteNav" aria-label="Main"><a href="index.html">Home</a><a href="resume.html">Résumé</a><a href="ai-project.html">AI Project</a><a href="projects.html">Projects</a><a href="stories.html" aria-current=page>Stories</a><a href="writing.html">Writing</a><a href="reflection.html">Reflection</a><a href="brand.html">Brand</a></nav>
+  </div>
+</header>
+<main>
+
+<style>
+.story{display:grid;grid-template-columns:minmax(0,.8fr) minmax(0,1.2fr);gap:clamp(20px,4vw,56px);padding:clamp(32px,5vw,56px) 0;border-top:1px solid var(--line)}
+.story h2{font-size:clamp(24px,2.8vw,32px);margin-top:14px}
+.sb{display:grid;gap:0;background:var(--paper);border:1px solid var(--line);border-radius:20px;overflow:hidden}
+.st{display:grid;grid-template-columns:110px minmax(0,1fr);gap:16px;padding:18px 22px;border-bottom:1px solid var(--line)}
+.st:last-child{border-bottom:0}
+.st span{font-weight:700;color:var(--gold);font-size:14.5px}
+.st p{margin:0}
+@media(max-width:820px){.story{grid-template-columns:1fr}}
+@media(max-width:480px){.st{grid-template-columns:1fr;gap:4px}}
+</style>
+<section class="phero"><div class="wrap">
+  <span class="kicker">Core Story Set</span>
+  <h1>Four stories, in STAR format</h1>
+  <p>Answers to the behavioral questions I get asked most, using Situation, Task, Action and Result.</p>
+  <div class="toc"><a href="#leadership">Leadership</a><a href="#initiative">Initiative</a><a href="#teamwork">Teamwork</a><a href="#data">Data</a></div>
+</div></section>
+<section class="wrap" style="padding-bottom:72px">
+<article class="story rise" id="leadership">
+  <div class="sh"><span class="chip">Leadership</span><h2>Leading people who knew more than me</h2><p class="small muted">Fufu N'Sauce · WashU Center for Experiential Learning</p></div>
+  <div class="sb"><div class="st"><span>Situation</span><p>I led a five-person team building a launch strategy for a local restaurant's spice line through WashU's Center for Experiential Learning.</p></div><div class="st"><span>Task</span><p>Several teammates had more business experience than I did, and everyone came in with different ideas. My job was to turn them into one plan.</p></div><div class="st"><span>Action</span><p>Instead of picking the loudest idea, I gave everyone space to share their thinking, then grouped it into themes. To compare options fairly, we ran Desirability, Feasibility, Viability assessments on three products, so decisions came from shared criteria.</p></div><div class="st"><span>Result</span><p>We delivered a prioritized launch strategy and a re-engineered food truck plan. I learned that leading experts isn't about having the best answer. It's about building the process that gets the team to one.</p></div></div>
+</article><article class="story rise" id="initiative">
+  <div class="sh"><span class="chip">Initiative</span><h2>Learning on the job by asking the right questions</h2><p class="small muted">UltraSight · Strategic Marketing Analyst</p></div>
+  <div class="sb"><div class="st"><span>Situation</span><p>At UltraSight, a cardiac AI startup, I had a wide range of responsibilities, from CRM work to KOL mapping, and had to learn most of it on the job.</p></div><div class="st"><span>Task</span><p>I noticed people kept asking the clinical and medical directors for studies, often not knowing whether we had them. No one owned fixing it.</p></div><div class="st"><span>Action</span><p>I started asking questions: what do you search for, and where do you get stuck? Then I chose 300+ studies, built categories with help from Claude, checked them with our medical director, and set up NotebookLM so answers came only from our sources.</p></div><div class="st"><span>Result</span><p>The whole company, about 40 people, now uses it, and teammates said finding evidence takes about half the time.</p></div></div>
+</article><article class="story rise" id="teamwork">
+  <div class="sh"><span class="chip">Teamwork</span><h2>Keeping a team aligned across a messy problem</h2><p class="small muted">Generate Health · Healthcare Consulting Club</p></div>
+  <div class="sb"><div class="st"><span>Situation</span><p>As project lead for WashU's Healthcare Consulting Club, I worked with Generate Health, a maternal health nonprofit in St. Louis.</p></div><div class="st"><span>Task</span><p>It had 300+ partners, a lot of data and many different kinds of relationships, but limited staff and money. Our team had to build one framework that worked for all of it.</p></div><div class="st"><span>Action</span><p>I split the work across workstreams by partner type so each analyst owned a clear piece, and kept everyone working toward the same question. When one universal scorecard proved unfair to community partners, I pushed the team to switch to role-specific rubrics.</p></div><div class="st"><span>Result</span><p>We presented a four-rubric framework and a Network Health Map that flagged behavioral health as the network's most urgent gap.</p></div></div>
+</article><article class="story rise" id="data">
+  <div class="sh"><span class="chip">Data</span><h2>Learning R and Stata fast, on real data</h2><p class="small muted">Olin Business School · Research Assistant</p></div>
+  <div class="sb"><div class="st"><span>Situation</span><p>As a research assistant at Olin, I worked on a study of how emotions spread between team members over time.</p></div><div class="st"><span>Task</span><p>I had to prepare a 230+ participant longitudinal dataset for multilevel modeling, and I had to learn R and Stata quickly to do it.</p></div><div class="st"><span>Action</span><p>I learned by working on the real data. I processed Qualtrics exports with 250 variables across two time points, computed composite scores, and broke the work into small steps so I could check each output before moving on.</p></div><div class="st"><span>Result</span><p>The dataset was ready for time-lagged analysis. I learned that the fastest way to pick up a tool is to be responsible for real output with it.</p></div></div>
+</article>
+</section>
+
+</main>
+<footer class="foot">
+  <div class="wrap">
+    <div class="cols">
+      <div>
+        <h3>Let's talk</h3>
+        <p>I'm open to full-time roles in strategy and to conversations about healthcare.</p>
+        <p><a href="mailto:binvidushi@gmail.com">binvidushi@gmail.com</a><br>
+        <a href="https://www.linkedin.com/in/vidushibinani">linkedin.com/in/vidushibinani</a><br>
+        St. Louis, MO · from Gurgaon, India</p>
+      </div>
+      <div>
+        <h3>On this site</h3>
+        <ul><li><a href="resume.html">Résumé</a></li><li><a href="ai-project.html">AI Project</a></li><li><a href="projects.html">Projects</a></li><li><a href="stories.html">Stories</a></li><li><a href="writing.html">Writing</a></li><li><a href="reflection.html">Reflection</a></li><li><a href="brand.html">Brand</a></li></ul>
+      </div>
+      <div>
+        <h3>About this portfolio</h3>
+        <ul>
+          <li><a href="ai-statement.html">AI design statement</a></li>
+          <li><a href="guide.html">Portfolio guide (MGT 2010)</a></li>
+          <li><a href="assets/Vidushi-Binani-Resume.pdf">Download résumé (PDF)</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="fine">© 2026 Vidushi Binani · Built with plain HTML and CSS, hosted free on GitHub Pages.</div>
+  </div>
+</footer>
+<script>{
+const b=document.getElementById('menuBtn'),n=document.getElementById('siteNav');
+b.addEventListener('click',()=>{const o=n.classList.toggle('open');b.setAttribute('aria-expanded',o)});
+const els=document.querySelectorAll('.rise');
+if('IntersectionObserver' in window){const io=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){e.target.classList.add('in');io.unobserve(e.target)}}),{threshold:.12});els.forEach(el=>io.observe(el))}else els.forEach(el=>el.classList.add('in'));
+}</script>
+</body>
+</html>

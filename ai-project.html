@@ -1,0 +1,182 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>AI Project · Vidushi Binani</title>
+<meta name="description" content="Vidushi Binani — Economics + Psychology at WashU, focused on growth strategy and healthcare.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter+Tight:wght@500;600;650;700&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+<script>new MutationObserver(()=>{for(const c of document.querySelectorAll('.stack td:not([data-l])')){let i=0,p=c;while(p=p.previousElementSibling)i+=p.colSpan;c.dataset.l=c.closest('table').rows[0].cells[i]?.textContent||''}}).observe(document,{childList:true,subtree:true})</script>
+</head>
+<body>
+<header class="top">
+  <div class="wrap">
+    <a class="mark" href="index.html"><svg viewBox="0 0 28 32" aria-hidden="true"><path d="M2.5 31V14.5a11.5 11.5 0 0 1 23 0V31" fill="none" stroke="var(--gold)" stroke-width="2.2"/><text x="14" y="25" text-anchor="middle" font-family="Inter Tight,Inter,sans-serif" font-weight="700" font-size="9.5" fill="currentColor">VB</text></svg><span>Vidushi Binani</span></a>
+    <button class="menu" id="menuBtn" aria-expanded="false" aria-controls="siteNav">Menu</button>
+    <nav class="nav" id="siteNav" aria-label="Main"><a href="index.html">Home</a><a href="resume.html">Résumé</a><a href="ai-project.html" aria-current=page>AI Project</a><a href="projects.html">Projects</a><a href="stories.html">Stories</a><a href="writing.html">Writing</a><a href="reflection.html">Reflection</a><a href="brand.html">Brand</a></nav>
+  </div>
+</header>
+<main>
+
+<style>
+.scqa{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:0;border:1px solid var(--line);border-radius:22px;overflow:hidden;background:var(--paper)}
+.scqa div{padding:24px;border-right:1px solid var(--line)}
+.scqa div:last-child{border-right:0;background:var(--deep);color:var(--on-deep)}
+.scqa b{display:block;font-family:"Inter Tight",sans-serif;font-size:40px;line-height:1;color:var(--gold);margin-bottom:10px}
+.scqa h3{font-size:18px}
+.scqa p{font-size:15px;margin:0}
+@media(max-width:900px){.scqa{grid-template-columns:1fr 1fr}.scqa div:nth-child(2){border-right:0}.scqa div:nth-child(-n+2){border-bottom:1px solid var(--line)}}
+@media(max-width:520px){.scqa{grid-template-columns:1fr}.scqa div{border-right:0;border-bottom:1px solid var(--line)}}
+.split{display:grid;grid-template-columns:1fr 1fr;gap:18px}
+@media(max-width:720px){.split{grid-template-columns:1fr}}
+.split ul{padding-left:1.1em;margin:0}
+.split li{margin-bottom:8px}
+.canvas{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:1px;background:var(--line);border:1px solid var(--line);border-radius:22px;overflow:hidden}
+.cv{background:var(--paper);padding:20px 22px}
+@media(max-width:1000px){.canvas{grid-template-columns:1fr 1fr}}
+@media(max-width:520px){.canvas{grid-template-columns:1fr}}
+.cv span{display:block;font-weight:700;font-size:13.5px;color:var(--gold);margin-bottom:6px}
+.cv p{margin:0;font-size:15px}
+.mock{border-radius:20px;overflow:hidden;border:1px solid var(--line);background:var(--paper);box-shadow:0 30px 60px -36px rgba(23,21,15,.5)}
+.mock .bar{display:flex;gap:7px;align-items:center;padding:12px 16px;border-bottom:1px solid var(--line);font-size:13px;color:var(--muted)}
+.mock .bar i{width:10px;height:10px;border-radius:50%;background:var(--line)}
+.mock .body{display:grid;grid-template-columns:240px minmax(0,1fr)}
+.mock .src{border-right:1px solid var(--line);padding:16px;font-size:13.5px}
+.mock .src b{display:block;margin:12px 0 6px;font-size:12.5px;color:var(--muted)}
+.mock .src div{padding:6px 8px;border-radius:8px;margin-bottom:2px}
+.mock .src div.on{background:var(--bg)}
+.mock .qa{padding:20px;font-size:15px}
+.bubble{background:var(--bg);border-radius:14px;padding:12px 14px;margin-bottom:12px;max-width:52ch}
+.bubble.me{margin-left:auto;background:var(--deep);color:var(--on-deep)}
+.cite{display:inline-block;font-size:12px;font-weight:700;border-radius:6px;padding:0 6px;background:color-mix(in srgb,var(--gold) 20%,transparent);color:var(--gold)}
+@media(max-width:720px){.mock .body{grid-template-columns:1fr}.mock .src{border-right:0;border-bottom:1px solid var(--line)}}
+</style>
+
+<section class="phero"><div class="wrap">
+  <span class="kicker">AI Project · UltraSight · Summer 2026</span>
+  <h1 style="max-width:18ch">Building a clinical evidence knowledge base people actually use</h1>
+  <p>As a Strategic Marketing Analyst at UltraSight, a cardiac AI startup, I turned 300+ scattered clinical studies into a searchable AI knowledge base for the whole company.</p>
+  <div class="meta"><span class="chip">NotebookLM</span><span class="chip">Claude</span><span class="chip">~40 users</span><span class="chip">300+ studies</span><span class="chip">~50% faster search</span></div>
+</div></section>
+
+<section class="wrap rise" style="padding-bottom:20px">
+  <div class="scqa">
+    <div><b>S</b><h3>Situation</h3><p>UltraSight makes AI software for cardiac ultrasound. Sales and marketing constantly need clinical evidence to answer customer and partner questions.</p></div>
+    <div><b>C</b><h3>Complication</h3><p>There was no single place to find it. People asked around or went to the clinical or medical director, often not knowing if we even had the study.</p></div>
+    <div><b>Q</b><h3>Question</h3><p>How do we make our evidence easy for anyone to find, without risking wrong answers about clinical data?</p></div>
+    <div><b>A</b><h3>Answer</h3><p>An AI knowledge base built around what the team actually searches for. Teammates said finding evidence took about half the time.</p></div>
+  </div>
+</section>
+
+<section class="band"><div class="wrap">
+  <div class="article">
+    <h2>What I asked AI to do, and why</h2>
+    <p>The problem wasn't a lack of evidence. It was that nobody could find it. So I used AI for the two parts that were slow and repetitive:</p>
+    <ul>
+      <li><b>Organizing (Claude).</b> I asked Claude to help streamline 300+ studies, divide them into clear sections and sort them so things were easy to find. It suggested structures; I decided which ones matched how the team actually worked.</li>
+      <li><b>Answering questions (NotebookLM).</b> Teammates ask a question in plain English and get an answer drawn only from our uploaded studies, with a citation back to the source.</li>
+    </ul>
+    <h2>Why NotebookLM</h2>
+    <p>With clinical data, a confident wrong answer is worse than no answer. NotebookLM only answers from the sources you give it. It can't pull in random information from the internet. That strictness was the whole point.</p>
+  </div>
+  <div class="split" style="margin-top:28px">
+    <div class="card rise"><h3>What I did</h3><ul>
+      <li>Asked teammates what they search for most</li>
+      <li>Chose which studies went in</li>
+      <li>Built the categories</li>
+      <li>Checked the setup with our medical director</li>
+      <li>Walked people through using it</li>
+    </ul></div>
+    <div class="card rise"><h3>What AI did</h3><ul>
+      <li>Claude: sorted studies into sections and suggested structures</li>
+      <li>NotebookLM: answers questions from our sources only</li>
+      <li>NotebookLM: cites the exact study behind each answer</li>
+    </ul></div>
+  </div>
+  <div class="article" style="margin-top:12px">
+    <h2>How AI changed the result</h2>
+    <ul>
+      <li><b>Without AI,</b> the best I could have built was a shared folder. People would still need to know exactly what to look for.</li>
+      <li><b>With AI,</b> anyone can ask a question and get pointed to the right study, even if they don't know it exists.</li>
+      <li>Questions that used to go to the medical director can now be answered by the tool, which frees up clinical leaders' time.</li>
+    </ul>
+    <h2>What I learned</h2>
+    <ul>
+      <li>AI was good at organizing. Deciding what mattered was my job, and that came from talking to the team and the medical director.</li>
+      <li>Picking the right tool matters as much as how you prompt it. For high-stakes information, pick the strict one.</li>
+      <li>Launching isn't the finish line. Version 1 only worked once people knew how to use it and the gaps were filled.</li>
+    </ul>
+  </div>
+</div></section>
+
+<section class="band paper"><div class="wrap">
+  <span class="kicker">AI Task Canvas</span>
+  <h2>The project on one page</h2>
+  <p class="muted">The same framework we use in MGT 2010 to plan AI-assisted work: what the problem is, who does what, and how the output gets checked.</p>
+  <div class="canvas rise" style="margin-top:24px"><div class="cv"><span>Problem</span><p>Clinical evidence was scattered. People asked around, or went to the clinical or medical director, without knowing if we had what they needed.</p></div><div class="cv"><span>Goal</span><p>Anyone at the company can find the right evidence fast, with no made-up answers.</p></div><div class="cv"><span>Users</span><p>The whole company, about 40 people, mainly sales and marketing.</p></div><div class="cv"><span>Inputs</span><p>300+ clinical studies, plus the team's list of what they search for most.</p></div><div class="cv"><span>AI's role</span><p>Claude helped sort the studies into clear sections and suggested a structure. NotebookLM answers questions using only our uploaded studies, with citations.</p></div><div class="cv"><span>My role</span><p>Asked the team what they needed, chose the studies, built the categories, and checked the setup with the medical director.</p></div><div class="cv"><span>Verification</span><p>NotebookLM only answers from sources we upload and cites them. The medical director reviewed how the evidence was organized.</p></div><div class="cv"><span>Iteration</span><p>Version 1 had gaps: some people didn't know how to use it, some studies were missing, and some documents were internal-only. I walked teammates through it, added the missing studies, and kept internal documents separate.</p></div><div class="cv"><span>Result</span><p>Used across the company. Teammates said finding evidence took about half the time.</p></div><div class="cv"><span>Limits</span><p>It's only as good as the studies we upload, and it needs updating as new evidence comes out. The 50% is a team estimate, not a timed test.</p></div></div>
+</div></section>
+
+<section class="band"><div class="wrap">
+  <span class="kicker">The deliverable</span>
+  <h2>What it looks like to use</h2>
+  <p class="muted">The real tool is internal to UltraSight, so this is an illustrative mockup. The categories and study titles below are made up.</p>
+  <div class="mock rise" style="margin-top:22px">
+    <div class="bar"><i></i><i></i><i></i><span style="margin-left:8px">Clinical Evidence Library · NotebookLM</span></div>
+    <div class="body">
+      <div class="src">
+        <b>Categories</b>
+        <div class="on">Clinical validation (sample)</div>
+        <div>Workflow &amp; time savings (sample)</div>
+        <div>Training new users (sample)</div>
+        <div>Health economics (sample)</div>
+        <div>Conference abstracts (sample)</div>
+        <b>Sources</b>
+        <div>300+ studies</div>
+      </div>
+      <div class="qa">
+        <div class="bubble me">Do we have evidence that non-specialists can capture usable heart images with our software?</div>
+        <div class="bubble">Yes. Two studies in <b>Clinical validation</b> look at this. Both report that users with little ultrasound experience captured images experts rated as usable <span class="cite">1</span> <span class="cite">2</span>. A third, in <b>Training new users</b>, covers how long that took to learn <span class="cite">3</span>.</div>
+        <p class="small muted" style="margin:0">Every answer links back to the study it came from, so the team can check it before sending it to a customer.</p>
+      </div>
+    </div>
+  </div>
+</div></section>
+
+</main>
+<footer class="foot">
+  <div class="wrap">
+    <div class="cols">
+      <div>
+        <h3>Let's talk</h3>
+        <p>I'm open to full-time roles in strategy and to conversations about healthcare.</p>
+        <p><a href="mailto:binvidushi@gmail.com">binvidushi@gmail.com</a><br>
+        <a href="https://www.linkedin.com/in/vidushibinani">linkedin.com/in/vidushibinani</a><br>
+        St. Louis, MO · from Gurgaon, India</p>
+      </div>
+      <div>
+        <h3>On this site</h3>
+        <ul><li><a href="resume.html">Résumé</a></li><li><a href="ai-project.html">AI Project</a></li><li><a href="projects.html">Projects</a></li><li><a href="stories.html">Stories</a></li><li><a href="writing.html">Writing</a></li><li><a href="reflection.html">Reflection</a></li><li><a href="brand.html">Brand</a></li></ul>
+      </div>
+      <div>
+        <h3>About this portfolio</h3>
+        <ul>
+          <li><a href="ai-statement.html">AI design statement</a></li>
+          <li><a href="guide.html">Portfolio guide (MGT 2010)</a></li>
+          <li><a href="assets/Vidushi-Binani-Resume.pdf">Download résumé (PDF)</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="fine">© 2026 Vidushi Binani · Built with plain HTML and CSS, hosted free on GitHub Pages.</div>
+  </div>
+</footer>
+<script>{
+const b=document.getElementById('menuBtn'),n=document.getElementById('siteNav');
+b.addEventListener('click',()=>{const o=n.classList.toggle('open');b.setAttribute('aria-expanded',o)});
+const els=document.querySelectorAll('.rise');
+if('IntersectionObserver' in window){const io=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){e.target.classList.add('in');io.unobserve(e.target)}}),{threshold:.12});els.forEach(el=>io.observe(el))}else els.forEach(el=>el.classList.add('in'));
+}</script>
+</body>
+</html>

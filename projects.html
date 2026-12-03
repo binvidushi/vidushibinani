@@ -1,0 +1,145 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Projects · Vidushi Binani</title>
+<meta name="description" content="Vidushi Binani — Economics + Psychology at WashU, focused on growth strategy and healthcare.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter+Tight:wght@500;600;650;700&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+<script>new MutationObserver(()=>{for(const c of document.querySelectorAll('.stack td:not([data-l])')){let i=0,p=c;while(p=p.previousElementSibling)i+=p.colSpan;c.dataset.l=c.closest('table').rows[0].cells[i]?.textContent||''}}).observe(document,{childList:true,subtree:true})</script>
+</head>
+<body>
+<header class="top">
+  <div class="wrap">
+    <a class="mark" href="index.html"><svg viewBox="0 0 28 32" aria-hidden="true"><path d="M2.5 31V14.5a11.5 11.5 0 0 1 23 0V31" fill="none" stroke="var(--gold)" stroke-width="2.2"/><text x="14" y="25" text-anchor="middle" font-family="Inter Tight,Inter,sans-serif" font-weight="700" font-size="9.5" fill="currentColor">VB</text></svg><span>Vidushi Binani</span></a>
+    <button class="menu" id="menuBtn" aria-expanded="false" aria-controls="siteNav">Menu</button>
+    <nav class="nav" id="siteNav" aria-label="Main"><a href="index.html">Home</a><a href="resume.html">Résumé</a><a href="ai-project.html">AI Project</a><a href="projects.html" aria-current=page>Projects</a><a href="stories.html">Stories</a><a href="writing.html">Writing</a><a href="reflection.html">Reflection</a><a href="brand.html">Brand</a></nav>
+  </div>
+</header>
+<main>
+
+<style>
+.proj{display:grid;grid-template-columns:minmax(0,1.15fr) minmax(0,.85fr);gap:clamp(24px,4vw,56px);align-items:start}
+@media(max-width:860px){.proj{grid-template-columns:1fr}}
+.proj aside{display:grid;gap:14px}
+.fact{background:var(--paper);border:1px solid var(--line);border-radius:18px;padding:18px 20px}
+.fact span{display:block;font-size:13.5px;color:var(--muted);font-weight:600}
+.fact b{font-family:"Inter Tight",sans-serif;font-size:28px;letter-spacing:-.02em}
+.doc{display:block;border-radius:14px;overflow:hidden;border:1px solid var(--line);box-shadow:0 20px 40px -28px rgba(23,21,15,.5);background:#fff}
+.doc:hover{border-color:var(--gold)}
+.steps{counter-reset:s;list-style:none;padding:0;margin:0 0 1em}
+.steps li{counter-increment:s;position:relative;padding:0 0 14px 48px}
+.steps li::before{content:counter(s);position:absolute;left:0;top:-2px;width:32px;height:36px;border-radius:999px 999px 6px 6px;background:var(--deep);color:var(--on-deep);display:grid;place-items:center;font-weight:700;font-size:14px}
+</style>
+<section class="phero"><div class="wrap">
+  <span class="kicker">Projects</span>
+  <h1>Two client projects, start to finish</h1>
+  <p>A communication strategy for a St. Louis foundation (MGT 2010) and a partner evaluation framework for a maternal health nonprofit (Healthcare Consulting Club). Each one includes the full deliverable.</p>
+  <div class="toc"><a href="#youthbridge">YouthBridge</a><a href="#generate-health">Generate Health</a></div>
+</div></section>
+
+<section class="band paper" id="youthbridge"><div class="wrap">
+  <span class="kicker">MGT 2010 · Professor Dohrman · Fall 2026 · Group 5</span>
+  <h2>YouthBridge: the local answer advisors can't get anywhere else</h2>
+  <div class="proj" style="margin-top:20px">
+    <div class="article">
+      <h3>The project</h3>
+      <p>YouthBridge Community Foundation wanted to grow its charitable assets through St. Louis financial advisors. Fourteen financial firms already partnered with it, but referrals mostly happened by chance, and a new donor relationship could take up to eighteen months.</p>
+      <p>Our research showed advisors weren't the obstacle. Most see philanthropy conversations as part of their job, but many don't know how to start one or which local nonprofits to recommend. YouthBridge already had that local knowledge. It just wasn't packaged for advisors to use.</p>
+      <h3>Our recommendation</h3>
+      <ol class="steps">
+        <li><b>Client conversations.</b> A one-page playbook for the advisor and a St. Louis Giving Guide for the client.</li>
+        <li><b>Local recommendations.</b> The advisor emails a cause and gift size; YouthBridge replies with local options and what past gifts achieved.</li>
+        <li><b>Completing the gift.</b> A 30-Day Giving Challenge, then a "Next Chapter" card showing the client what their money did.</li>
+      </ol>
+      <h3>Why it's valuable</h3>
+      <p>It turns knowledge YouthBridge already has into something advisors use with clients, and it fits the foundation's real constraints: six staff and no paid media.</p>
+      <h3>What I learned</h3>
+      <ul>
+        <li>Start with what the audience already wants. Advisors were willing; they just needed tools.</li>
+        <li>Constraints make a strategy better. Designing for six staff forced us to keep every step simple.</li>
+        <li>A clear story beats a long list. Following one advisor through the whole process made the plan easy to follow.</li>
+      </ul>
+      <div class="btns"><a class="btn solid" href="assets/YouthBridge-Client-Packet.pdf">Open the full client packet (PDF)</a></div>
+    </div>
+    <aside>
+      <a href="assets/YouthBridge-Client-Packet.pdf" class="doc"><img src="assets/cover-youthbridge.jpg" alt="Cover of the YouthBridge final client packet"></a>
+      <div class="fact"><span>Current partner firms the plan targets first</span><b>14</b></div>
+      <div class="fact"><span>Granted by YouthBridge in 2025</span><b>$10.1M</b><div class="small muted">to 248 nonprofits, per the foundation's 2025 impact report</div></div>
+      <div class="fact"><span>Deliverables</span><div>Executive summary, 16-slide pitch deck, PAC analysis, playbook and giving guide mockups, AI design statement</div></div>
+      <div class="fact"><span>My role</span><div>Team member and client contact for Group 5</div></div>
+    </aside>
+  </div>
+</div></section>
+
+<section class="band" id="generate-health"><div class="wrap">
+  <span class="kicker">WashU Healthcare Consulting Club · Project Lead</span>
+  <h2>Generate Health: a fairer way to evaluate 300+ partners</h2>
+  <div class="proj" style="margin-top:20px">
+    <div class="article">
+      <h3>The project</h3>
+      <p>Generate Health is a St. Louis nonprofit working to eliminate racial disparities in maternal and infant health for Black families. It works with a large network of partners, but had no standard way to decide which partnerships do the most for its mission or where to spend scarce resources.</p>
+      <h3>What we built</h3>
+      <ul>
+        <li><b>Role-specific rubrics</b> for four partner types (systems, funded, referral and data), each with its own weighted KPIs. A hospital and a community group shouldn't be scored the same way.</li>
+        <li><b>Interview guides</b> naming who to talk to at each partner and what to ask.</li>
+        <li><b>A Network Health Map</b> showing where the network is thin. It flagged behavioral health as the most urgent gap.</li>
+      </ul>
+      <h3>Why it's valuable</h3>
+      <p>Generate Health can pilot the rubrics on a few partners, recruit for the gaps the map shows, and explain to funders why those gaps matter.</p>
+      <h3>What I learned</h3>
+      <ul>
+        <li>One scorecard for everyone would have been unfair. We changed course to evaluate each partner on its role.</li>
+        <li>A score is a signal, not a verdict. Some of the most important partners hold community trust that no number captures.</li>
+        <li>Leading means keeping many workstreams pointed at the same question.</li>
+      </ul>
+      <div class="btns"><a class="btn solid" href="assets/Generate-Health-Partner-Framework.pdf">Open the client presentation (PDF)</a></div>
+    </div>
+    <aside>
+      <a href="assets/Generate-Health-Partner-Framework.pdf" class="doc"><img src="assets/gh-map.jpg" alt="Network Health Map slide from the Generate Health presentation, showing partner tiers and recruitment gaps"></a>
+      <div class="fact"><span>Partner types</span><b>4</b></div>
+      <div class="fact"><span>Partners in scope</span><b>300+</b></div>
+      <div class="fact"><span>Most urgent gap found</span><div>Behavioral and mental health capacity</div></div>
+      <div class="fact"><span>My role</span><div>Project lead, coordinating analysts across workstreams and presenting to the client</div></div>
+    </aside>
+  </div>
+</div></section>
+
+</main>
+<footer class="foot">
+  <div class="wrap">
+    <div class="cols">
+      <div>
+        <h3>Let's talk</h3>
+        <p>I'm open to full-time roles in strategy and to conversations about healthcare.</p>
+        <p><a href="mailto:binvidushi@gmail.com">binvidushi@gmail.com</a><br>
+        <a href="https://www.linkedin.com/in/vidushibinani">linkedin.com/in/vidushibinani</a><br>
+        St. Louis, MO · from Gurgaon, India</p>
+      </div>
+      <div>
+        <h3>On this site</h3>
+        <ul><li><a href="resume.html">Résumé</a></li><li><a href="ai-project.html">AI Project</a></li><li><a href="projects.html">Projects</a></li><li><a href="stories.html">Stories</a></li><li><a href="writing.html">Writing</a></li><li><a href="reflection.html">Reflection</a></li><li><a href="brand.html">Brand</a></li></ul>
+      </div>
+      <div>
+        <h3>About this portfolio</h3>
+        <ul>
+          <li><a href="ai-statement.html">AI design statement</a></li>
+          <li><a href="guide.html">Portfolio guide (MGT 2010)</a></li>
+          <li><a href="assets/Vidushi-Binani-Resume.pdf">Download résumé (PDF)</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="fine">© 2026 Vidushi Binani · Built with plain HTML and CSS, hosted free on GitHub Pages.</div>
+  </div>
+</footer>
+<script>{
+const b=document.getElementById('menuBtn'),n=document.getElementById('siteNav');
+b.addEventListener('click',()=>{const o=n.classList.toggle('open');b.setAttribute('aria-expanded',o)});
+const els=document.querySelectorAll('.rise');
+if('IntersectionObserver' in window){const io=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){e.target.classList.add('in');io.unobserve(e.target)}}),{threshold:.12});els.forEach(el=>io.observe(el))}else els.forEach(el=>el.classList.add('in'));
+}</script>
+</body>
+</html>

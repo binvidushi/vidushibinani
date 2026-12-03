@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>AI Statement · Vidushi Binani</title>
+<meta name="description" content="Vidushi Binani — Economics + Psychology at WashU, focused on growth strategy and healthcare.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter+Tight:wght@500;600;650;700&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+<script>new MutationObserver(()=>{for(const c of document.querySelectorAll('.stack td:not([data-l])')){let i=0,p=c;while(p=p.previousElementSibling)i+=p.colSpan;c.dataset.l=c.closest('table').rows[0].cells[i]?.textContent||''}}).observe(document,{childList:true,subtree:true})</script>
+</head>
+<body>
+<header class="top">
+  <div class="wrap">
+    <a class="mark" href="index.html"><svg viewBox="0 0 28 32" aria-hidden="true"><path d="M2.5 31V14.5a11.5 11.5 0 0 1 23 0V31" fill="none" stroke="var(--gold)" stroke-width="2.2"/><text x="14" y="25" text-anchor="middle" font-family="Inter Tight,Inter,sans-serif" font-weight="700" font-size="9.5" fill="currentColor">VB</text></svg><span>Vidushi Binani</span></a>
+    <button class="menu" id="menuBtn" aria-expanded="false" aria-controls="siteNav">Menu</button>
+    <nav class="nav" id="siteNav" aria-label="Main"><a href="index.html">Home</a><a href="resume.html">Résumé</a><a href="ai-project.html">AI Project</a><a href="projects.html">Projects</a><a href="stories.html">Stories</a><a href="writing.html">Writing</a><a href="reflection.html">Reflection</a><a href="brand.html">Brand</a></nav>
+  </div>
+</header>
+<main>
+
+<section class="phero"><div class="wrap">
+  <span class="kicker">Disclosure</span>
+  <h1>AI design statement</h1>
+  <p>I used AI to help build this portfolio. Here's exactly where, what I did myself and how I checked the output.</p>
+</div></section>
+<section class="wrap" style="padding-bottom:88px">
+  <div class="tablebox rise"><table class="stack">
+    <thead><tr><th>Part of the portfolio</th><th>Tool</th><th>What I did</th><th>How I checked it</th></tr></thead>
+    <tbody>
+      <tr><td>Site design and code</td><td>Claude</td><td>Chose the look (colors from my headshot), the pages and what goes on each one.</td><td>Reviewed every page on desktop and phone and asked for changes.</td></tr>
+      <tr><td>Stories, essays, reflection and project pages</td><td>Claude</td><td>Supplied my experiences, opinions and details. Claude drafted from my notes.</td><td>Edited each draft to sound like me and corrected anything that wasn't accurate.</td></tr>
+      <tr><td>Research and citations</td><td>Claude (web search)</td><td>Chose the topics and the position in my thought piece.</td><td>Opened each source to confirm every statistic before publishing.</td></tr>
+      <tr><td>AI Project (UltraSight)</td><td>NotebookLM, Claude</td><td>Built the knowledge base. The AI used inside the project is explained on the <a href="ai-project.html">AI Project</a> page.</td><td>See the AI Task Canvas on that page.</td></tr>
+      <tr><td>YouthBridge client packet</td><td>Claude, ChatGPT</td><td>Team project; our AI use is logged component by component.</td><td>Appendix C of the <a href="assets/YouthBridge-Client-Packet.pdf">client packet</a>, with chat links.</td></tr>
+    </tbody>
+  </table></div>
+  <div class="card rise" style="margin-top:20px">
+    <h3>Chat link</h3>
+    <p style="margin:0">The full conversation used to build this site: <a id="chatlink" href="https://claude.ai">Claude conversation</a></p>
+  </div>
+</section>
+
+</main>
+<footer class="foot">
+  <div class="wrap">
+    <div class="cols">
+      <div>
+        <h3>Let's talk</h3>
+        <p>I'm open to full-time roles in strategy and to conversations about healthcare.</p>
+        <p><a href="mailto:binvidushi@gmail.com">binvidushi@gmail.com</a><br>
+        <a href="https://www.linkedin.com/in/vidushibinani">linkedin.com/in/vidushibinani</a><br>
+        St. Louis, MO · from Gurgaon, India</p>
+      </div>
+      <div>
+        <h3>On this site</h3>
+        <ul><li><a href="resume.html">Résumé</a></li><li><a href="ai-project.html">AI Project</a></li><li><a href="projects.html">Projects</a></li><li><a href="stories.html">Stories</a></li><li><a href="writing.html">Writing</a></li><li><a href="reflection.html">Reflection</a></li><li><a href="brand.html">Brand</a></li></ul>
+      </div>
+      <div>
+        <h3>About this portfolio</h3>
+        <ul>
+          <li><a href="ai-statement.html">AI design statement</a></li>
+          <li><a href="guide.html">Portfolio guide (MGT 2010)</a></li>
+          <li><a href="assets/Vidushi-Binani-Resume.pdf">Download résumé (PDF)</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="fine">© 2026 Vidushi Binani · Built with plain HTML and CSS, hosted free on GitHub Pages.</div>
+  </div>
+</footer>
+<script>{
+const b=document.getElementById('menuBtn'),n=document.getElementById('siteNav');
+b.addEventListener('click',()=>{const o=n.classList.toggle('open');b.setAttribute('aria-expanded',o)});
+const els=document.querySelectorAll('.rise');
+if('IntersectionObserver' in window){const io=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){e.target.classList.add('in');io.unobserve(e.target)}}),{threshold:.12});els.forEach(el=>io.observe(el))}else els.forEach(el=>el.classList.add('in'));
+}</script>
+</body>
+</html>
