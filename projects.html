@@ -7,16 +7,16 @@
 <meta name="description" content="Vidushi Binani — Economics + Psychology at WashU, focused on growth strategy and healthcare.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Inter+Tight:wght@500;600;650;700&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,400..700;1,9..144,400..700&family=DM+Sans:opsz,wght@9..40,400..700&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="style.css">
 <script>new MutationObserver(()=>{for(const c of document.querySelectorAll('.stack td:not([data-l])')){let i=0,p=c;while(p=p.previousElementSibling)i+=p.colSpan;c.dataset.l=c.closest('table').rows[0].cells[i]?.textContent||''}}).observe(document,{childList:true,subtree:true})</script>
 </head>
 <body>
 <header class="top">
   <div class="wrap">
-    <a class="mark" href="index.html"><svg viewBox="0 0 28 32" aria-hidden="true"><path d="M2.5 31V14.5a11.5 11.5 0 0 1 23 0V31" fill="none" stroke="var(--gold)" stroke-width="2.2"/><text x="14" y="25" text-anchor="middle" font-family="Inter Tight,Inter,sans-serif" font-weight="700" font-size="9.5" fill="currentColor">VB</text></svg><span>Vidushi Binani</span></a>
+    <a class="mark" href="index.html">Vidushi Binani</a>
     <button class="menu" id="menuBtn" aria-expanded="false" aria-controls="siteNav">Menu</button>
-    <nav class="nav" id="siteNav" aria-label="Main"><a href="index.html">Home</a><a href="resume.html">Résumé</a><a href="ai-project.html">AI Project</a><a href="projects.html" aria-current=page>Projects</a><a href="stories.html">Stories</a><a href="writing.html">Writing</a><a href="reflection.html">Reflection</a><a href="brand.html">Brand</a></nav>
+    <nav class="nav" id="siteNav" aria-label="Main"><a href="index.html">Home</a><a href="resume.html">Résumé</a><a href="ai-project.html">AI Project</a><a href="projects.html" aria-current=page>Projects</a><a href="stories.html">Stories</a><a href="writing.html">Writing</a><a href="brand.html">Brand</a><a href="ai-statement.html">AI Disclosure</a></nav>
   </div>
 </header>
 <main>
@@ -27,7 +27,7 @@
 .proj aside{display:grid;gap:14px}
 .fact{background:var(--paper);border:1px solid var(--line);border-radius:18px;padding:18px 20px}
 .fact span{display:block;font-size:13.5px;color:var(--muted);font-weight:600}
-.fact b{font-family:"Inter Tight",sans-serif;font-size:28px;letter-spacing:-.02em}
+.fact b{color:var(--gold);font-family:"Fraunces",Georgia,serif;font-weight:560;font-size:30px;letter-spacing:-.01em}
 .doc{display:block;border-radius:14px;overflow:hidden;border:1px solid var(--line);box-shadow:0 20px 40px -28px rgba(23,21,15,.5);background:#fff}
 .doc:hover{border-color:var(--gold)}
 .steps{counter-reset:s;list-style:none;padding:0;margin:0 0 1em}
@@ -36,9 +36,9 @@
 </style>
 <section class="phero"><div class="wrap">
   <span class="kicker">Projects</span>
-  <h1>Two client projects, start to finish</h1>
-  <p>A communication strategy for a St. Louis foundation (MGT 2010) and a partner evaluation framework for a maternal health nonprofit (Healthcare Consulting Club). Each one includes the full deliverable.</p>
-  <div class="toc"><a href="#youthbridge">YouthBridge</a><a href="#generate-health">Generate Health</a></div>
+  <h1>Three projects, start to finish</h1>
+  <p>A communication strategy for a St. Louis foundation (MGT 2010), a partner evaluation framework for a maternal health nonprofit (Healthcare Consulting Club) and an AI trust framework for JPMorgan (case competition finalist).</p>
+  <div class="toc"><a href="#youthbridge">YouthBridge</a><a href="#generate-health">Generate Health</a><a href="#jpmorgan">JPMorgan</a></div>
 </div></section>
 
 <section class="band paper" id="youthbridge"><div class="wrap">
@@ -96,14 +96,47 @@
         <li>A score is a signal, not a verdict. Some of the most important partners hold community trust that no number captures.</li>
         <li>Leading means keeping many workstreams pointed at the same question.</li>
       </ul>
-      <div class="btns"><a class="btn solid" href="assets/Generate-Health-Partner-Framework.pdf">Open the client presentation (PDF)</a></div>
+      <p class="small muted">The full client presentation is confidential to Generate Health, so this page summarizes the work instead.</p>
     </div>
     <aside>
-      <a href="assets/Generate-Health-Partner-Framework.pdf" class="doc"><img src="assets/gh-map.jpg" alt="Network Health Map slide from the Generate Health presentation, showing partner tiers and recruitment gaps"></a>
       <div class="fact"><span>Partner types</span><b>4</b></div>
       <div class="fact"><span>Partners in scope</span><b>300+</b></div>
       <div class="fact"><span>Most urgent gap found</span><div>Behavioral and mental health capacity</div></div>
       <div class="fact"><span>My role</span><div>Project lead, coordinating analysts across workstreams and presenting to the client</div></div>
+    </aside>
+  </div>
+</div></section>
+
+<section class="band paper" id="jpmorgan"><div class="wrap">
+  <span class="kicker">JPMorgan Chase Innovate for Impact · Team Lead · Finalist · Jan–Mar 2026</span>
+  <h2>JPMorgan: making AI answers something bankers can trust</h2>
+  <div class="proj" style="margin-top:20px">
+    <div class="article">
+      <h3>The project</h3>
+      <p>JPMorgan employees use an internal AI tool, LLM Suite, for real work. The challenge: make its answers reliable, accurate and secure enough to use in high-stakes decisions.</p>
+      <p>AI answers usually go wrong for three reasons: the evidence is missing, the sources are stale or conflict with each other, or the model says more than the evidence supports. Left alone, that means bad information in decisions and sensitive data at risk.</p>
+      <h3>Our recommendation</h3>
+      <ol class="steps">
+        <li><b>Controlled retrieval.</b> The AI answers only from approved, ranked sources, with citations attached automatically.</li>
+        <li><b>Source health monitoring.</b> Data feeds are watched for staleness and conflicts. Problem sources get flagged and pushed down in the rankings.</li>
+        <li><b>Output validation.</b> Every factual claim is checked against the evidence before the user sees it. Unsupported answers are regenerated or blocked.</li>
+      </ol>
+      <p>Around that, we built a KPI framework (Unsupported Claim Rate, Cross-Source Discrepancy Rate, Regeneration Rate and user feedback, each with a target range), a privacy-first security layer (PII tokenization, prompt-injection defense and access-controlled retrieval), and a $250K budget with a six-phase rollout from KPI setup to a controlled pilot to company-wide launch.</p>
+      <h3>Why it's valuable</h3>
+      <p>It gives JPMorgan a way to measure whether its AI can be trusted instead of hoping it can, catching bad answers before they reach decisions and keeping client data protected.</p>
+      <h3>What I learned</h3>
+      <ul>
+        <li>Trust has to be measured. The KPIs turned "is the AI reliable?" into numbers a team can track every week.</li>
+        <li>A strong technical idea isn't credible without a budget and a rollout plan.</li>
+        <li>Leading a team of business, computer science, finance and biology majors meant constantly translating between technical and business language.</li>
+      </ul>
+      <div class="btns"><a class="btn solid" href="assets/JPMorgan-Innovate-for-Impact.pdf">Open the final presentation (PDF)</a></div>
+    </div>
+    <aside>
+      <a href="assets/JPMorgan-Innovate-for-Impact.pdf" class="doc"><img src="assets/cover-jpm.jpg" alt="Implementation slide from Team WashU's JPMorgan presentation, showing the six-phase rollout plan"></a>
+      <div class="fact"><span>Result</span><b>Top 13</b><div class="small muted">of 200 teams, selected as a finalist</div></div>
+      <div class="fact"><span>Implementation budget</span><b>$250K</b><div class="small muted">rolled out in 6 phases</div></div>
+      <div class="fact"><span>My role</span><div>Team lead for a team of four</div></div>
     </aside>
   </div>
 </div></section>
@@ -121,12 +154,12 @@
       </div>
       <div>
         <h3>On this site</h3>
-        <ul><li><a href="resume.html">Résumé</a></li><li><a href="ai-project.html">AI Project</a></li><li><a href="projects.html">Projects</a></li><li><a href="stories.html">Stories</a></li><li><a href="writing.html">Writing</a></li><li><a href="reflection.html">Reflection</a></li><li><a href="brand.html">Brand</a></li></ul>
+        <ul><li><a href="resume.html">Résumé</a></li><li><a href="ai-project.html">AI Project</a></li><li><a href="projects.html">Projects</a></li><li><a href="stories.html">Stories</a></li><li><a href="writing.html">Writing</a></li><li><a href="brand.html">Brand</a></li><li><a href="ai-statement.html">AI Disclosure</a></li></ul>
       </div>
       <div>
-        <h3>About this portfolio</h3>
+        <h3>More</h3>
         <ul>
-          <li><a href="ai-statement.html">AI design statement</a></li>
+          <li><a href="reflection.html">Reflection</a></li>
           <li><a href="guide.html">Portfolio guide (MGT 2010)</a></li>
           <li><a href="assets/Vidushi-Binani-Resume.pdf">Download résumé (PDF)</a></li>
         </ul>

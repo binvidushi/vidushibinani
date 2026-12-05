@@ -7,16 +7,16 @@
 <meta name="description" content="Vidushi Binani — Economics + Psychology at WashU, focused on growth strategy and healthcare.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Inter+Tight:wght@500;600;650;700&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,400..700;1,9..144,400..700&family=DM+Sans:opsz,wght@9..40,400..700&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="style.css">
 <script>new MutationObserver(()=>{for(const c of document.querySelectorAll('.stack td:not([data-l])')){let i=0,p=c;while(p=p.previousElementSibling)i+=p.colSpan;c.dataset.l=c.closest('table').rows[0].cells[i]?.textContent||''}}).observe(document,{childList:true,subtree:true})</script>
 </head>
 <body>
 <header class="top">
   <div class="wrap">
-    <a class="mark" href="index.html"><svg viewBox="0 0 28 32" aria-hidden="true"><path d="M2.5 31V14.5a11.5 11.5 0 0 1 23 0V31" fill="none" stroke="var(--gold)" stroke-width="2.2"/><text x="14" y="25" text-anchor="middle" font-family="Inter Tight,Inter,sans-serif" font-weight="700" font-size="9.5" fill="currentColor">VB</text></svg><span>Vidushi Binani</span></a>
+    <a class="mark" href="index.html">Vidushi Binani</a>
     <button class="menu" id="menuBtn" aria-expanded="false" aria-controls="siteNav">Menu</button>
-    <nav class="nav" id="siteNav" aria-label="Main"><a href="index.html" aria-current=page>Home</a><a href="resume.html">Résumé</a><a href="ai-project.html">AI Project</a><a href="projects.html">Projects</a><a href="stories.html">Stories</a><a href="writing.html">Writing</a><a href="reflection.html">Reflection</a><a href="brand.html">Brand</a></nav>
+    <nav class="nav" id="siteNav" aria-label="Main"><a href="index.html" aria-current=page>Home</a><a href="resume.html">Résumé</a><a href="ai-project.html">AI Project</a><a href="projects.html">Projects</a><a href="stories.html">Stories</a><a href="writing.html">Writing</a><a href="brand.html">Brand</a><a href="ai-statement.html">AI Disclosure</a></nav>
   </div>
 </header>
 <main>
@@ -24,21 +24,20 @@
 <style>
 .hero{padding:clamp(40px,6vw,80px) 0 clamp(48px,6vw,88px);overflow:hidden}
 .hero .wrap{display:grid;grid-template-columns:minmax(0,1.05fr) minmax(0,.95fr);gap:clamp(28px,5vw,72px);align-items:center}
-.hero h1{font-size:clamp(46px,7.4vw,92px);line-height:.98;letter-spacing:-.035em;margin-bottom:22px}
+.hero h1{font-size:clamp(48px,7.6vw,96px);line-height:.98;letter-spacing:-.025em;margin-bottom:22px}
 .hero .tag{font-size:clamp(19px,2.2vw,23px);line-height:1.45;max-width:30ch;margin-bottom:18px}
 .now{display:inline-flex;align-items:center;gap:10px;font-size:15px;padding:8px 16px 8px 10px;border-radius:999px;background:var(--paper);border:1px solid var(--line)}
 .now i{width:9px;height:9px;border-radius:50%;background:var(--gold);box-shadow:0 0 0 4px color-mix(in srgb,var(--gold) 22%,transparent)}
-.portrait{position:relative;aspect-ratio:4/5;max-width:470px;justify-self:end;width:100%}
-.portrait svg{position:absolute;inset:-4% -9% auto -9%;width:118%;height:auto;stroke:var(--line);stroke-width:1.5;fill:none}
-.portrait .frame{position:absolute;inset:0;border-radius:var(--arch);overflow:hidden;box-shadow:0 30px 60px -30px rgba(23,21,15,.45);outline:1px solid var(--line);outline-offset:10px}
+.portrait{position:relative;aspect-ratio:1/1;max-width:440px;justify-self:end;width:100%}
+.portrait .frame{position:absolute;inset:0;border-radius:50%;overflow:hidden;box-shadow:0 30px 60px -32px rgba(23,21,15,.45);outline:1px solid var(--line);outline-offset:10px}
 .portrait img{width:100%;height:100%;object-fit:cover;object-position:50% 30%}
-.portrait .cap{position:absolute;left:-18px;bottom:28px;background:var(--paper);border:1px solid var(--line);border-radius:14px;padding:10px 14px;font-size:13.5px;line-height:1.35;box-shadow:0 10px 30px -18px rgba(0,0,0,.4)}
+.portrait .cap{position:absolute;left:-10px;bottom:6%;background:var(--paper);border:1px solid var(--line);border-radius:14px;padding:10px 14px;font-size:13.5px;line-height:1.35;box-shadow:0 10px 30px -18px rgba(0,0,0,.4)}
 .portrait .cap b{display:block;font-size:14.5px}
 @media(max-width:760px){.hero .wrap{grid-template-columns:1fr}.portrait{justify-self:start;max-width:360px;order:-1}.portrait .cap{left:12px}}
-.stats{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
+.stats{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));background:var(--deep);border-radius:22px;overflow:hidden}
 .stats div{padding:26px 22px;border-right:1px solid var(--line)}
 .stats div:last-child{border-right:0}
-.stats b{display:block;font-family:"Inter Tight",sans-serif;font-size:clamp(30px,3.6vw,44px);letter-spacing:-.03em;line-height:1}
+.stats b{display:block;color:var(--gold);font-family:"Fraunces",Georgia,serif;font-weight:560;font-size:clamp(32px,3.8vw,46px);letter-spacing:-.02em;line-height:1}
 .stats span{display:block;margin-top:8px;font-size:14.5px;color:var(--muted);line-height:1.4}
 @media(max-width:760px){.stats{grid-template-columns:1fr 1fr}.stats div:nth-child(2){border-right:0}.stats div:nth-child(-n+2){border-bottom:1px solid var(--line)}}
 .about{display:grid;grid-template-columns:minmax(0,.8fr) minmax(0,1.2fr);gap:clamp(24px,5vw,64px)}
@@ -48,16 +47,18 @@
 .facts li span{color:var(--muted);font-size:14.5px}
 @media(max-width:480px){.facts li{grid-template-columns:1fr;gap:2px}}
 .looking{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:18px;margin-top:28px}
-.looking div{border-top:1px solid #4A443B;padding-top:18px}
+.looking div{border-top:1px solid var(--tan);padding-top:18px}
 .looking h3{color:var(--on-deep)}
+.ints{display:grid;grid-template-columns:1fr 1fr;gap:18px;margin-top:24px}
+.ints .big{display:block;font-family:"Fraunces",Georgia,serif;font-weight:560;font-size:clamp(34px,4vw,48px);line-height:1;color:var(--gold);margin-bottom:14px}
+@media(max-width:720px){.ints{grid-template-columns:1fr}}
 @media(max-width:760px){.looking{grid-template-columns:1fr}}
 </style>
 
 <section class="hero">
   <div class="wrap">
     <div>
-      <span class="now"><i></i>Incoming Summer Associate at AlphaSights · 2027</span>
-      <h1 style="margin-top:22px">Vidushi<br>Binani</h1>
+      <h1>Vidushi<br>Binani</h1>
       <p class="tag">Economics and Psychology student at WashU, focused on growth strategy and healthcare.</p>
       <div class="btns">
         <a class="btn solid" href="ai-project.html">See my work</a>
@@ -65,8 +66,7 @@
       </div>
     </div>
     <div class="portrait">
-      <svg viewBox="0 0 600 400" aria-hidden="true"><path d="M0 400V150a46 46 0 0 1 92 0v250" /><path d="M110 400V150a46 46 0 0 1 92 0v250" /><path d="M220 400V150a46 46 0 0 1 92 0v250" /><path d="M330 400V150a46 46 0 0 1 92 0v250" /><path d="M440 400V150a46 46 0 0 1 92 0v250" /><path d="M550 400V150a46 46 0 0 1 92 0v250" /></svg>
-      <div class="frame"><img src="assets/vidushi.jpg" alt="Portrait of Vidushi Binani in a black blazer under a stone arcade at Washington University"></div>
+      <div class="frame"><img src="assets/vidushi.jpg" alt="Portrait of Vidushi Binani in a black blazer"></div>
       <div class="cap"><b>Washington University in St. Louis</b>Class of 2028 · Gurgaon, India</div>
     </div>
   </div>
@@ -94,7 +94,7 @@
         <li><span>Next</span><div>Client Services Summer Associate at AlphaSights, New York, summer 2027</div></li>
         <li><span>Most recently</span><div>Strategic Marketing Analyst at UltraSight, Cambridge, MA</div></li>
         <li><span>Leading</span><div>President of Women in Finance · Project Lead, Healthcare Consulting Club</div></li>
-        <li><span>Off the clock</span><div>Taekwondo black belt, vinyl records, strategy board games, poker, food reviews</div></li>
+        <li><span>Off the clock</span><div><a href="#interests">Dance and trying new restaurants</a>, plus a Taekwondo black belt, vinyl records and strategy board games</div></li>
       </ul>
     </div>
   </div>
@@ -112,16 +112,37 @@
   </div>
 </section>
 
+<section class="band paper" id="interests">
+  <div class="wrap">
+    <span class="kicker">Interests</span>
+    <h2>Outside of work</h2>
+    <div class="ints">
+      <div class="card rise">
+        <b class="big">Since age 5</b>
+        <h3>Dance</h3>
+        <p>I've been dancing since I was five. I trained in Kathak, a classical Indian dance form, for 14 years before college, and I kept going at WashU as president of the classical dance team.</p>
+        <p>As a sophomore, I joined WashU Bhangra to learn a completely different style.</p>
+      </div>
+      <div class="card rise">
+        <b class="big">300</b>
+        <h3>New restaurants in 2026</h3>
+        <p>I tried 300 new restaurants this year. I love finding new spots for food and coffee and trying cuisines I haven't had before.</p>
+        <p>One day, I want to open a restaurant of my own.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
 <section class="band">
   <div class="wrap">
     <span class="kicker">Explore</span>
     <h2>What's on this site</h2>
     <div class="grid" style="margin-top:28px">
       <a class="card rise" href="ai-project.html"><div class="ico"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3v4M12 17v4M3 12h4M17 12h4M6 6l2.5 2.5M15.5 15.5 18 18M18 6l-2.5 2.5M8.5 15.5 6 18"/></svg></div><h3>AI Project</h3><p class="muted">How I built a clinical evidence knowledge base at UltraSight with NotebookLM and Claude.</p><span class="go">Read the case →</span></a>
-      <a class="card rise" href="projects.html"><div class="ico"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 7a2 2 0 0 1 2-2h4l2 2h8a2 2 0 0 1 2 2v8a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2z"/></svg></div><h3>Projects</h3><p class="muted">Client strategy for YouthBridge Community Foundation and a partner framework for Generate Health.</p><span class="go">See the work →</span></a>
+      <a class="card rise" href="projects.html"><div class="ico"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 7a2 2 0 0 1 2-2h4l2 2h8a2 2 0 0 1 2 2v8a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2z"/></svg></div><h3>Projects</h3><p class="muted">Client strategy for YouthBridge, a partner framework for Generate Health and an AI trust framework for JPMorgan.</p><span class="go">See the work →</span></a>
       <a class="card rise" href="stories.html"><div class="ico"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 5h16v11H9l-5 4z"/></svg></div><h3>Stories</h3><p class="muted">Four STAR stories on leadership, initiative, teamwork and data.</p><span class="go">Read the stories →</span></a>
       <a class="card rise" href="writing.html"><div class="ico"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 20l4-1 11-11-3-3L5 16z"/><path d="M14 6l3 3"/></svg></div><h3>Writing</h3><p class="muted">Why I'm drawn to strategy consulting, the problem I want to work on, and my take on AI in business school.</p><span class="go">Start reading →</span></a>
-      <a class="card rise" href="reflection.html"><div class="ico"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="9" cy="8" r="3"/><path d="M3 20a6 6 0 0 1 12 0"/><circle cx="17" cy="9" r="2.5"/><path d="M15.5 14.5A5 5 0 0 1 21 19"/></svg></div><h3>Reflection</h3><p class="muted">Three people who shaped how I think about work, from Kolkata to Cambridge.</p><span class="go">Read the reflection →</span></a>
+      <a class="card rise" href="reflection.html"><div class="ico"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="9" cy="8" r="3"/><path d="M3 20a6 6 0 0 1 12 0"/><circle cx="17" cy="9" r="2.5"/><path d="M15.5 14.5A5 5 0 0 1 21 19"/></svg></div><h3>Reflection</h3><p class="muted">Two people who shaped how I think about work: my dad, who works in strategy, and my manager at UltraSight.</p><span class="go">Read the reflection →</span></a>
       <a class="card rise" href="brand.html"><div class="ico"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3a9 9 0 1 0 0 18c1.2 0 2-.8 2-1.8 0-1.4-1.3-1.7-1.3-3 0-1 .8-1.7 1.8-1.7H17a4 4 0 0 0 4-4C21 6.4 17 3 12 3z"/><circle cx="7.5" cy="11" r="1"/><circle cx="10" cy="7" r="1"/><circle cx="15" cy="7" r="1"/></svg></div><h3>Brand &amp; SWOT</h3><p class="muted">My brand style guide, LinkedIn banner and an honest self-assessment.</p><span class="go">See the guide →</span></a>
     </div>
   </div>
@@ -140,12 +161,12 @@
       </div>
       <div>
         <h3>On this site</h3>
-        <ul><li><a href="resume.html">Résumé</a></li><li><a href="ai-project.html">AI Project</a></li><li><a href="projects.html">Projects</a></li><li><a href="stories.html">Stories</a></li><li><a href="writing.html">Writing</a></li><li><a href="reflection.html">Reflection</a></li><li><a href="brand.html">Brand</a></li></ul>
+        <ul><li><a href="resume.html">Résumé</a></li><li><a href="ai-project.html">AI Project</a></li><li><a href="projects.html">Projects</a></li><li><a href="stories.html">Stories</a></li><li><a href="writing.html">Writing</a></li><li><a href="brand.html">Brand</a></li><li><a href="ai-statement.html">AI Disclosure</a></li></ul>
       </div>
       <div>
-        <h3>About this portfolio</h3>
+        <h3>More</h3>
         <ul>
-          <li><a href="ai-statement.html">AI design statement</a></li>
+          <li><a href="reflection.html">Reflection</a></li>
           <li><a href="guide.html">Portfolio guide (MGT 2010)</a></li>
           <li><a href="assets/Vidushi-Binani-Resume.pdf">Download résumé (PDF)</a></li>
         </ul>
